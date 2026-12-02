@@ -1,8 +1,10 @@
-# .github
+# Community guidelines
 
 Default community health files for every repository under [@bahriy-dev](https://github.com/bahriy-dev).
 
-GitHub uses these files for any repository that does not have its own copy:
+## Guides and templates
+
+Individual repositories can provide their own project-specific instructions.
 
 | File | Purpose |
 | --- | --- |
